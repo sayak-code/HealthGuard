@@ -1,0 +1,8 @@
+{
+  "name": "HealthGuard",
+  "description": "A comprehensive healthcare companion for medicine tracking, emergency SOS, local provider search, and wellness resources.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
